@@ -1,0 +1,3 @@
+styles-panel.png  (your Figma colour and text styles panel)
+sample-screen.png (your Figma sample screen)
+plugin.png
